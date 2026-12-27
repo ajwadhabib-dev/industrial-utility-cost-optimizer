@@ -23,3 +23,24 @@ Quantify the annual bill savings, Capex, simple payback period, 15-year NPV, and
 | **Full Package (E1–E4)** | 1,80,75,599 | 39,62,719 | 12,00,000 | **3.7 months** | 3,16,45,080 | 299,100 | 214.16 |
 
 ## Project Structure
+```text
+├── data/raw/
+│   ├── indian_ht_tariff.csv
+│   └── plant_billing_monthly.csv
+├── src/efirst/
+│   ├── __init__.py
+│   ├── model.py
+│   └── params.py
+├── requirements.txt
+└── README.md
+```
+
+## How to Run
+```bash
+pip install -r requirements.txt
+python -m src.efirst.model
+```
+
+## Key Insights
+- **Zero-kWh Quick Win:** Installing the APFC panel alone eliminates power factor penalties and lowers kVA demand charges, delivering ₹16.75 L/yr in savings with a **2.0-month payback** without altering process operations.
+- **Compounding Value:** Combining APFC with chiller VFDs, compressed air leak audits, and HVAC scheduling cuts the annual electricity bill by ₹39.63 L/yr (18.0%), achieves a **3.7-month payback**, and avoids **214.16 tCO₂/yr**.
